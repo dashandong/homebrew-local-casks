@@ -1,6 +1,6 @@
 cask "eudic" do
-  version "2026.11.18"
-  sha256 "8f4621edb79f75e6d33904a1290392606bf4bebe936fa9b288fad41db4836f69"
+  version "2026.11.25"
+  sha256 "9bfc53ec83d5b87c24275a7a5c453905b0ad1736434e2a2856ddda87613de9ca"
 
   url "https://static.eudic.net/pkg/eudicmac.dmg?v=#{version.dots_to_hyphens}",
       verified:   "static.frdic.com/pkg/",
